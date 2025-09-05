@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engenharia</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="p-5">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="https://source.unsplash.com/100x50/?gear,icon" alt="Logo Engenharia" class="nav-img" loading="lazy">
+      <ul class="nav mt-5">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Projetos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-primary rotacao-botao fw-bold">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold">A +</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold">A -</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex justify-content-between align-items-center">
+        <div class="esquerda-conteudo">
+          <h1 class="display-4 text-white fst-italic fw-bold">Bem-vindo ao mundo da</h1>
+          <a href="#engenharia" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero conhecer!</a>
+        </div>
+        <img src="https://images.pexels.com/photos/3862135/pexels-photo-3862135.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Engenheiros em projeto" class="img-fluid img-inicio">
+      </div>
+    </section>
+
+    <section id="engenharia" class="my-5 pt-6">
+      <div class="container d-flex align-items-center">
+        <div class="col-4 d-flex justify-content-center">
+          <img src="https://images.pexels.com/photos/3182826/pexels-photo-3182826.jpeg?auto=compress&cs=tinysrgb&w=800" class="rounded-pill" alt="Estudante de engenharia" width="273" height="331" loading="lazy">
+        </div>
+        <div class="col-5">
+          <h2>O que é Engenharia?</h2>
+          <p class="p-2">
+            A engenharia é a área do conhecimento responsável por projetar, construir e otimizar soluções...
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2 class="text-center pt-5">Projetos em Destaque</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-md-center">
+          <div class="col-md-4">
+            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-5" alt="Ponte moderna">
+          </div>
+          <div class="col-md-4">
+            <img src="https://images.unsplash.com/photo-1581092334607-1e7eab9c2a42?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-5" alt="Máquinas industriais">
+          </div>
+        </div>
+        <div class="row mt-4 justify-content-md-center">
+          <div class="col-md-4">
+            <img src="https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-5" alt="Energia renovável">
+          </div>
+          <div class="col-md-4">
+            <img src="https://images.unsplash.com/photo-1502920514313-52581002a659?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-5" alt="Cidade inteligente">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario">
+          <h2 class="mb-3">Entre em contato</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center p-3 fst-italic">
+    <p>Acesse nossas redes:</p>
+    <i class="bi bi-whatsapp"></i>
+    <i class="bi bi-instagram"></i>
+    <i class="bi bi-linkedin"></i>
+    <p class="mt-3">Desenvolvido por você. Projeto fictício sem fins comerciais.</p>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
